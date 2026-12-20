@@ -19,4 +19,6 @@ python -m http.server 8000 --bind 127.0.0.1
 - 在 `assets/data/library.json` 维护预印本索引。采集脚本和审核流程见[更新说明](scripts/README.md)。
 - GitHub Pages 从本仓库 `main` 分支的根目录发布。更新本仓库不会替换社区原站。
 
+反诈历程整理自成都无糖信息技术有限公司情报中心《网络犯罪态势与打击治理年鉴》，部分时间和表述经核对调整。原图见 [1950–2010](assets/img/yearbook-1950-2010.jpg) 和 [2011–2025](assets/img/yearbook-2011-2025.jpg)。
+
 地球夜景来自 [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/)。论文、头像和机构标识归各自权利人所有。

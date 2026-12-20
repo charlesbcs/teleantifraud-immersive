@@ -116,15 +116,6 @@ window.initResearch = function ({ papers, lang, resolveAssetUrl, slugifyPublicat
     zoom.onclick = () => zoom.setAttribute("aria-pressed", String(zoom.getAttribute("aria-pressed") === "false"));
   }
 
-  document.querySelectorAll("[data-yearbook]").forEach(link => {
-    link.addEventListener("click", event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      const title = t("网络犯罪态势与打击治理年鉴", "Cybercrime and Enforcement Yearbook") + " · " + link.textContent;
-      showImage({ shortTitle: title, title, image: link.href });
-    });
-  });
-
   async function copyBib(p, button) {
     if (button.getAttribute("aria-disabled") === "true") return;
     const { key, authors, primaryClass, doi } = p.citation;

@@ -37,8 +37,6 @@ main > :is(.school-wall, .home-columns, .featured, .cta-band), .site-footer {
   margin-inline: auto;
   margin-block-start: clamp(44px, 5vw, 84px);
 }
-.earth-credit { margin-top: 1rem; font-size: .76rem; }
-.earth-credit a:hover { text-decoration: underline; }
 
 .site-header {
   position: fixed;
