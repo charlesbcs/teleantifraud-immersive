@@ -1,0 +1,22 @@
+# TeleAntiFraud · 沉浸版
+
+[中文首页](https://charlesbcs.github.io/teleantifraud-immersive/zh/) · [English site](https://charlesbcs.github.io/teleantifraud-immersive/) · [反诈资料库](https://charlesbcs.github.io/teleantifraud-immersive/zh/library.html)
+
+这是 [TeleAntiFraud 社区网站](https://teleantifraud.github.io/) 的独立沉浸版，包含通信地球、反诈历程、研究图谱、论文成果、社区成员与反诈资料库。中英文页面共用数据和静态资源。
+
+## 本地预览
+
+在仓库根目录运行以下命令，然后打开 [中文首页](http://127.0.0.1:8000/zh/)。
+
+```sh
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+## 维护
+
+- 英文页面在根目录，中文页面在 `zh/`。站内链接使用相对路径以适配 GitHub Pages 项目站。
+- 在 `assets/js/data.js` 维护社区成果、成员和合作单位，在 `assets/js/history-data.js` 维护反诈历程。
+- 在 `assets/data/library.json` 维护预印本索引。采集脚本和审核流程见[更新说明](scripts/README.md)。
+- GitHub Pages 从本仓库 `main` 分支的根目录发布。更新本仓库不会替换社区原站。
+
+地球夜景来自 [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/)。论文、头像和机构标识归各自权利人所有。
